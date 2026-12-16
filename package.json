@@ -2,10 +2,10 @@
   "name": "filehub",
   "version": "2.0.0",
   "description": "FileHub — каталог музейных файлов",
-  "main": "main.js",
+  "main": "src/main/main.js",
   "scripts": {
     "start": "electron .",
-    "server": "node server.js ./museum 4000",
+    "server": "node src/main/server.js ./museum 4000",
     "build": "electron-builder"
   },
   "devDependencies": {
@@ -15,7 +15,7 @@
   "build": {
     "appId": "com.practice.filehub",
     "productName": "FileHub",
-    "files": ["main.js", "preload.js", "server.js", "index.html", "style.css", "app.js"],
+    "files": ["src/**/*"],
     "extraResources": ["museum"],
     "win": { "target": "portable" }
   }
